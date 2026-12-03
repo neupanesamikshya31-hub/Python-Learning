@@ -21,9 +21,9 @@ elif userchoice == "scissors" and computerchoice == "paper":
     print("Congratulations! You win!")
 
 elif userchoice in choices:
-        print("You lose!")
+    print("You lose!")
 
 else:
-        print("Invalid choice! Please enter rock, paper, or scissors.")
+    print("Invalid choice! Please enter rock, paper, or scissors.")
 
 
